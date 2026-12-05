@@ -1,0 +1,18 @@
+{
+  "source_host": "Server27",
+  "source_root": "/data3/VLA/openpi",
+  "openpi_base_commit": "92006eece6c4bd47fffbdd82bf9c252f2cab484a",
+  "iag_source": "备份/hunhe2.py (uncommitted research snapshot)",
+  "gemma_source": "src/openpi/models/gemma.py (working tree snapshot)",
+  "libero_commit": "f3f4222e5846379e4b8ccfc281fba949309e8554",
+  "liberoplus_commit": "33cecef43ad171c97820ca2c667815a0f0ee240d",
+  "adaptations": [
+    "Explicit mode selection; default inter in CLI and sampler",
+    "Pi0.5 action query starts at token 0; Pi0 at token 1",
+    "Restore Pi0Config pi05=False and discrete_state_input=None; pi05_libero is explicit",
+    "Portable evaluation client and isolated benchmark configs/environments",
+    "Python 3.10 evaluation requirements, Torch 2.5.1 CPU for LIBERO-Plus weights_only API",
+    "Exclude old Docker launcher, conversion/demo scripts, ablation snapshots and weights"
+  ],
+  "validation": "CLI unit checks and six random tiny-model CPU inference checks passed; real checkpoints and full benchmarks not reproduced. See VALIDATION.md."
+}

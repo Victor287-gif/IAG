@@ -1,0 +1,26 @@
+# Shared isolated Python 3.10 environment. Torch is CPU-only; rendering uses EGL.
+numpy==1.23.5
+torch==2.5.1+cpu
+robosuite==1.4.0
+mujoco==3.2.3
+numba==0.59.1
+scipy==1.10.1
+matplotlib==3.7.5
+bddl==1.0.1
+gym==0.25.2
+easydict==1.9
+cloudpickle==2.1.0
+imageio[ffmpeg]==2.36.1
+opencv-python==4.6.0.66
+tyro==0.9.2
+PyYAML==6.0.2
+tqdm==4.67.1
+dm-tree==0.1.8
+msgpack==1.1.0
+pillow==10.4.0
+tree==0.2.4
+websockets==13.1
+# LIBERO-Plus noise and scene dependencies; harmless in the plain LIBERO env.
+Wand==0.6.13
+scikit-image==0.22.0
+usd-core==25.5

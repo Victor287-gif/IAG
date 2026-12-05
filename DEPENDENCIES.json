@@ -1,0 +1,3014 @@
+{
+  "note": "Lock-file attribution inventory; not a statement that every optional package is installed or uses the same license.",
+  "packages": [
+    {
+      "environment": "inference-lock",
+      "name": "absl-py",
+      "version": "2.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/absl-py/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "aiohappyeyeballs",
+      "version": "2.6.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/aiohappyeyeballs/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "aiohttp",
+      "version": "3.12.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/aiohttp/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "aiosignal",
+      "version": "1.3.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/aiosignal/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "annotated-types",
+      "version": "0.7.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/annotated-types/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "antlr4-python3-runtime",
+      "version": "4.9.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/antlr4-python3-runtime/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "appnope",
+      "version": "0.1.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/appnope/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "array-record",
+      "version": "0.7.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/array-record/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "asttokens",
+      "version": "3.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/asttokens/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "astunparse",
+      "version": "1.6.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/astunparse/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "attrs",
+      "version": "25.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/attrs/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "augmax",
+      "version": "0.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/augmax/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "av",
+      "version": "14.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/av/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "beartype",
+      "version": "0.19.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/beartype/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "beautifulsoup4",
+      "version": "4.13.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/beautifulsoup4/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "blinker",
+      "version": "1.9.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/blinker/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cachetools",
+      "version": "5.5.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cachetools/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "certifi",
+      "version": "2025.4.26",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/certifi/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cffi",
+      "version": "1.17.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cffi/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cfgv",
+      "version": "3.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cfgv/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "charset-normalizer",
+      "version": "3.4.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/charset-normalizer/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "chex",
+      "version": "0.1.89",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/chex/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "click",
+      "version": "8.2.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/click/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cloudpickle",
+      "version": "3.1.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cloudpickle/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cmake",
+      "version": "4.0.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cmake/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "colorama",
+      "version": "0.4.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/colorama/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "comm",
+      "version": "0.2.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/comm/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "contourpy",
+      "version": "1.3.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/contourpy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "crc32c",
+      "version": "2.7.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/crc32c/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "cycler",
+      "version": "0.12.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/cycler/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "datasets",
+      "version": "3.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/datasets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "debugpy",
+      "version": "1.8.14",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/debugpy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "decorator",
+      "version": "5.2.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/decorator/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "deepdiff",
+      "version": "8.5.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/deepdiff/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "diffusers",
+      "version": "0.33.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/diffusers/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dill",
+      "version": "0.3.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/dill/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "distlib",
+      "version": "0.3.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/distlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dlimp",
+      "version": "0.0.1",
+      "source": {
+        "git": "https://github.com/kvablack/dlimp?rev=ad72ce3a9b414db2185bc0b38461d4101a65477a#ad72ce3a9b414db2185bc0b38461d4101a65477a"
+      },
+      "project": "https://pypi.org/project/dlimp/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dm-control",
+      "version": "1.0.14",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/dm-control/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dm-env",
+      "version": "1.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/dm-env/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dm-tree",
+      "version": "0.1.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/dm-tree/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "dm-tree",
+      "version": "0.1.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/dm-tree/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "docker-pycreds",
+      "version": "0.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/docker-pycreds/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "docstring-parser",
+      "version": "0.16",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/docstring-parser/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "donfig",
+      "version": "0.8.1.post1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/donfig/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "draccus",
+      "version": "0.10.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/draccus/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "einops",
+      "version": "0.8.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/einops/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "equinox",
+      "version": "0.12.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/equinox/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "etils",
+      "version": "1.12.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/etils/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "evdev",
+      "version": "1.9.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/evdev/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "executing",
+      "version": "2.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/executing/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "farama-notifications",
+      "version": "0.0.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/farama-notifications/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "filelock",
+      "version": "3.18.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/filelock/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "flask",
+      "version": "3.1.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/flask/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "flatbuffers",
+      "version": "25.2.10",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/flatbuffers/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "flax",
+      "version": "0.10.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/flax/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "fonttools",
+      "version": "4.58.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/fonttools/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "frozenlist",
+      "version": "1.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/frozenlist/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "fsspec",
+      "version": "2025.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/fsspec/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gast",
+      "version": "0.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gast/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gcsfs",
+      "version": "2025.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gcsfs/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gdown",
+      "version": "5.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gdown/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gitdb",
+      "version": "4.0.12",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gitdb/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gitpython",
+      "version": "3.1.44",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gitpython/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "glfw",
+      "version": "2.9.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/glfw/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-api-core",
+      "version": "2.24.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-api-core/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-auth",
+      "version": "2.40.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-auth/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-auth-oauthlib",
+      "version": "1.2.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-auth-oauthlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-cloud-core",
+      "version": "2.4.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-cloud-core/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-cloud-storage",
+      "version": "3.1.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-cloud-storage/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-crc32c",
+      "version": "1.7.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-crc32c/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-pasta",
+      "version": "0.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-pasta/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "google-resumable-media",
+      "version": "2.7.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/google-resumable-media/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "googleapis-common-protos",
+      "version": "1.70.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/googleapis-common-protos/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "grpcio",
+      "version": "1.73.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/grpcio/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gym-aloha",
+      "version": "0.1.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gym-aloha/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "gymnasium",
+      "version": "0.29.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/gymnasium/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "h5py",
+      "version": "3.13.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/h5py/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "hf-transfer",
+      "version": "0.1.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/hf-transfer/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "hf-xet",
+      "version": "1.1.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/hf-xet/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "huggingface-hub",
+      "version": "0.32.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/huggingface-hub/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "humanize",
+      "version": "4.12.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/humanize/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "identify",
+      "version": "2.6.12",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/identify/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "idna",
+      "version": "3.10",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/idna/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "imageio",
+      "version": "2.37.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/imageio/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "imageio-ffmpeg",
+      "version": "0.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/imageio-ffmpeg/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "immutabledict",
+      "version": "4.2.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/immutabledict/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "importlib-metadata",
+      "version": "8.7.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/importlib-metadata/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "importlib-resources",
+      "version": "6.5.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/importlib-resources/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "iniconfig",
+      "version": "2.1.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/iniconfig/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "inquirerpy",
+      "version": "0.3.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/inquirerpy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ipykernel",
+      "version": "6.29.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ipykernel/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ipython",
+      "version": "9.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ipython/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ipython-pygments-lexers",
+      "version": "1.1.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ipython-pygments-lexers/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ipywidgets",
+      "version": "8.1.7",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ipywidgets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/itsdangerous/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jax",
+      "version": "0.5.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jax/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jax-cuda12-pjrt",
+      "version": "0.5.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jax-cuda12-pjrt/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jax-cuda12-plugin",
+      "version": "0.5.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jax-cuda12-plugin/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jaxlib",
+      "version": "0.5.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jaxlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jaxtyping",
+      "version": "0.2.36",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jaxtyping/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jedi",
+      "version": "0.19.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jedi/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jinja2/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jsonlines",
+      "version": "4.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jsonlines/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jupyter-client",
+      "version": "8.6.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jupyter-client/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jupyter-core",
+      "version": "5.8.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jupyter-core/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "jupyterlab-widgets",
+      "version": "3.0.15",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/jupyterlab-widgets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "keras",
+      "version": "2.15.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/keras/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "kiwisolver",
+      "version": "1.4.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/kiwisolver/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "labmaze",
+      "version": "1.0.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/labmaze/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "lerobot",
+      "version": "0.1.0",
+      "source": {
+        "git": "https://github.com/huggingface/lerobot?rev=0cf864870cf29f4738d3ade893e6fd13fbd7cdb5#0cf864870cf29f4738d3ade893e6fd13fbd7cdb5"
+      },
+      "project": "https://pypi.org/project/lerobot/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "libclang",
+      "version": "18.1.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/libclang/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "llvmlite",
+      "version": "0.44.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/llvmlite/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "lxml",
+      "version": "5.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/lxml/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "markdown",
+      "version": "3.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/markdown/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "markdown-it-py",
+      "version": "3.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/markdown-it-py/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "markupsafe",
+      "version": "3.0.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/markupsafe/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "matplotlib",
+      "version": "3.10.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/matplotlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "matplotlib-inline",
+      "version": "0.1.7",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/matplotlib-inline/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/mdurl/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "mergedeep",
+      "version": "1.3.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/mergedeep/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ml-collections",
+      "version": "1.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ml-collections/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ml-dtypes",
+      "version": "0.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ml-dtypes/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/mpmath/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "msgpack",
+      "version": "1.1.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/msgpack/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "mujoco",
+      "version": "2.3.7",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/mujoco/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "multidict",
+      "version": "6.4.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/multidict/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "multiprocess",
+      "version": "0.70.16",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/multiprocess/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "mypy-extensions",
+      "version": "1.1.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/mypy-extensions/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nest-asyncio",
+      "version": "1.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nest-asyncio/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "networkx",
+      "version": "3.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/networkx/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nodeenv",
+      "version": "1.9.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nodeenv/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "numba",
+      "version": "0.61.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/numba/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "numcodecs",
+      "version": "0.16.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/numcodecs/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "numpy",
+      "version": "1.26.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/numpy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "numpydantic",
+      "version": "1.6.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/numpydantic/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cublas-cu12",
+      "version": "12.6.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cublas-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cublas-cu12",
+      "version": "12.9.0.13",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cublas-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-cupti-cu12",
+      "version": "12.6.80",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-cupti-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-cupti-cu12",
+      "version": "12.9.19",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-cupti-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-nvcc-cu12",
+      "version": "12.9.41",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-nvcc-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-nvrtc-cu12",
+      "version": "12.6.77",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-nvrtc-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-runtime-cu12",
+      "version": "12.6.77",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-runtime-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cuda-runtime-cu12",
+      "version": "12.9.37",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cuda-runtime-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cudnn-cu12",
+      "version": "9.5.1.17",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cudnn-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cudnn-cu12",
+      "version": "9.10.1.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cudnn-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cufft-cu12",
+      "version": "11.3.0.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cufft-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cufft-cu12",
+      "version": "11.4.0.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cufft-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cufile-cu12",
+      "version": "1.11.1.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cufile-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-curand-cu12",
+      "version": "10.3.7.77",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-curand-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cusolver-cu12",
+      "version": "11.7.1.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cusolver-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cusolver-cu12",
+      "version": "11.7.4.40",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cusolver-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cusparse-cu12",
+      "version": "12.5.4.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cusparse-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cusparse-cu12",
+      "version": "12.5.9.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cusparse-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-cusparselt-cu12",
+      "version": "0.6.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-cusparselt-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-ml-py",
+      "version": "12.575.51",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-ml-py/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-nccl-cu12",
+      "version": "2.26.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-nccl-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-nccl-cu12",
+      "version": "2.26.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-nccl-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-nvjitlink-cu12",
+      "version": "12.6.85",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-nvjitlink-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-nvjitlink-cu12",
+      "version": "12.9.41",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-nvjitlink-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "nvidia-nvtx-cu12",
+      "version": "12.6.77",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/nvidia-nvtx-cu12/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "oauthlib",
+      "version": "3.2.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/oauthlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "omegaconf",
+      "version": "2.3.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/omegaconf/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "opencv-python",
+      "version": "4.11.0.86",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/opencv-python/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "opencv-python-headless",
+      "version": "4.11.0.86",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/opencv-python-headless/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "openpi",
+      "version": "0.1.0",
+      "source": {
+        "editable": "."
+      },
+      "project": "https://pypi.org/project/openpi/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "openpi-client",
+      "version": "0.1.0",
+      "source": {
+        "editable": "packages/openpi-client"
+      },
+      "project": "https://pypi.org/project/openpi-client/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "opt-einsum",
+      "version": "3.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/opt-einsum/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "optax",
+      "version": "0.2.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/optax/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "orbax-checkpoint",
+      "version": "0.11.13",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/orbax-checkpoint/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "orderly-set",
+      "version": "5.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/orderly-set/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "packaging",
+      "version": "25.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/packaging/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pandas",
+      "version": "2.2.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pandas/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "parso",
+      "version": "0.8.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/parso/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pexpect",
+      "version": "4.9.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pexpect/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pfzy",
+      "version": "0.3.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pfzy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pillow",
+      "version": "11.2.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pillow/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "platformdirs",
+      "version": "4.3.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/platformdirs/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pluggy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "polars",
+      "version": "1.30.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/polars/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pre-commit",
+      "version": "4.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pre-commit/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "promise",
+      "version": "2.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/promise/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "prompt-toolkit",
+      "version": "3.0.51",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/prompt-toolkit/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "propcache",
+      "version": "0.3.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/propcache/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "proto-plus",
+      "version": "1.26.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/proto-plus/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "protobuf",
+      "version": "4.25.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/protobuf/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "psutil",
+      "version": "7.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/psutil/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ptyprocess",
+      "version": "0.7.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ptyprocess/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pure-eval",
+      "version": "0.2.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pure-eval/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyarrow",
+      "version": "20.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyarrow/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyasn1",
+      "version": "0.6.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyasn1/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyasn1-modules/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pycparser",
+      "version": "2.22",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pycparser/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pydantic",
+      "version": "2.11.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pydantic/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pydantic-core",
+      "version": "2.33.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pydantic-core/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pygments",
+      "version": "2.19.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pygments/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pymunk",
+      "version": "7.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pymunk/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pynput",
+      "version": "1.8.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pynput/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pynvml",
+      "version": "12.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pynvml/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyobjc-core",
+      "version": "11.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyobjc-core/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyobjc-framework-applicationservices",
+      "version": "11.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyobjc-framework-applicationservices/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyobjc-framework-cocoa",
+      "version": "11.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyobjc-framework-cocoa/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyobjc-framework-coretext",
+      "version": "11.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyobjc-framework-coretext/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyobjc-framework-quartz",
+      "version": "11.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyobjc-framework-quartz/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyopengl",
+      "version": "3.1.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyopengl/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyparsing",
+      "version": "3.2.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyparsing/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pysocks",
+      "version": "1.7.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pysocks/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pytest",
+      "version": "8.3.5",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pytest/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/python-dateutil/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "python-xlib",
+      "version": "0.33",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/python-xlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pytz",
+      "version": "2025.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pytz/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pywin32",
+      "version": "310",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pywin32/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyyaml",
+      "version": "6.0.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyyaml/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyyaml-include",
+      "version": "1.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyyaml-include/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "pyzmq",
+      "version": "26.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/pyzmq/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "regex",
+      "version": "2024.11.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/regex/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "requests",
+      "version": "2.32.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/requests/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "requests-oauthlib",
+      "version": "2.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/requests-oauthlib/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "rerun-sdk",
+      "version": "0.23.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/rerun-sdk/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "rich",
+      "version": "14.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/rich/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "rsa",
+      "version": "4.9.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/rsa/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "ruff",
+      "version": "0.11.12",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/ruff/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "safetensors",
+      "version": "0.5.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/safetensors/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "scipy",
+      "version": "1.15.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/scipy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "sentencepiece",
+      "version": "0.2.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/sentencepiece/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "sentry-sdk",
+      "version": "2.29.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/sentry-sdk/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "setproctitle",
+      "version": "1.3.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/setproctitle/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "setuptools",
+      "version": "80.9.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/setuptools/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "shtab",
+      "version": "1.7.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/shtab/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "simple-parsing",
+      "version": "0.1.7",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/simple-parsing/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "simplejson",
+      "version": "3.20.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/simplejson/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "six",
+      "version": "1.17.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/six/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "smmap",
+      "version": "5.0.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/smmap/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "soupsieve",
+      "version": "2.7",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/soupsieve/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "stack-data",
+      "version": "0.6.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/stack-data/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "svgwrite",
+      "version": "1.4.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/svgwrite/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "sympy",
+      "version": "1.14.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/sympy/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorboard",
+      "version": "2.15.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorboard/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorboard-data-server",
+      "version": "0.7.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorboard-data-server/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow",
+      "version": "2.15.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow-cpu",
+      "version": "2.15.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow-cpu/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow-datasets",
+      "version": "4.9.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow-datasets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow-estimator",
+      "version": "2.15.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow-estimator/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow-io-gcs-filesystem",
+      "version": "0.37.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow-io-gcs-filesystem/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorflow-metadata",
+      "version": "1.17.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorflow-metadata/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tensorstore",
+      "version": "0.1.74",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tensorstore/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "termcolor",
+      "version": "3.1.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/termcolor/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tokenizers",
+      "version": "0.21.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tokenizers/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "toml",
+      "version": "0.10.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/toml/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "toolz",
+      "version": "1.0.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/toolz/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "torch",
+      "version": "2.7.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/torch/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "torchcodec",
+      "version": "0.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/torchcodec/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "torchvision",
+      "version": "0.22.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/torchvision/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tornado",
+      "version": "6.5.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tornado/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tqdm",
+      "version": "4.67.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tqdm/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tqdm-loggable",
+      "version": "0.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tqdm-loggable/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "traitlets",
+      "version": "5.14.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/traitlets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "transformers",
+      "version": "4.53.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/transformers/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tree",
+      "version": "0.2.4",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tree/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "treescope",
+      "version": "0.1.9",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/treescope/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "triton",
+      "version": "3.3.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/triton/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "typeguard",
+      "version": "4.4.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/typeguard/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "typing-extensions",
+      "version": "4.13.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/typing-extensions/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "typing-inspect",
+      "version": "0.9.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/typing-inspect/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "typing-inspection",
+      "version": "0.4.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/typing-inspection/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tyro",
+      "version": "0.9.22",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tyro/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "tzdata",
+      "version": "2025.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/tzdata/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "urllib3",
+      "version": "2.4.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/urllib3/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "virtualenv",
+      "version": "20.31.2",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/virtualenv/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "wadler-lindig",
+      "version": "0.1.6",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/wadler-lindig/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "wandb",
+      "version": "0.19.11",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/wandb/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "wcwidth",
+      "version": "0.2.13",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/wcwidth/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "websockets",
+      "version": "15.0.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/websockets/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "werkzeug",
+      "version": "3.1.3",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/werkzeug/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "wheel",
+      "version": "0.45.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/wheel/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "widgetsnbextension",
+      "version": "4.0.14",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/widgetsnbextension/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "wrapt",
+      "version": "1.14.1",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/wrapt/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "xxhash",
+      "version": "3.5.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/xxhash/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "yarl",
+      "version": "1.20.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/yarl/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "zarr",
+      "version": "3.0.8",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/zarr/"
+    },
+    {
+      "environment": "inference-lock",
+      "name": "zipp",
+      "version": "3.22.0",
+      "source": {
+        "registry": "https://mirrors.aliyun.com/pypi/simple"
+      },
+      "project": "https://pypi.org/project/zipp/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "absl-py",
+      "version": "2.5.1",
+      "project": "https://pypi.org/project/absl-py/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "attrs",
+      "version": "26.1.0",
+      "project": "https://pypi.org/project/attrs/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "bddl",
+      "version": "1.0.1",
+      "project": "https://pypi.org/project/bddl/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "click",
+      "version": "8.5.1",
+      "project": "https://pypi.org/project/click/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "cloudpickle",
+      "version": "2.1.0",
+      "project": "https://pypi.org/project/cloudpickle/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "contourpy",
+      "version": "1.3.2",
+      "project": "https://pypi.org/project/contourpy/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "cycler",
+      "version": "0.12.1",
+      "project": "https://pypi.org/project/cycler/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "dm-tree",
+      "version": "0.1.8",
+      "project": "https://pypi.org/project/dm-tree/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "docstring-parser",
+      "version": "0.18.0",
+      "project": "https://pypi.org/project/docstring-parser/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "easydict",
+      "version": "1.9",
+      "project": "https://pypi.org/project/easydict/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "etils",
+      "version": "1.13.0",
+      "project": "https://pypi.org/project/etils/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "exceptiongroup",
+      "version": "1.3.2",
+      "project": "https://pypi.org/project/exceptiongroup/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "fastjsonschema",
+      "version": "2.22.3",
+      "project": "https://pypi.org/project/fastjsonschema/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "filelock",
+      "version": "4.1.0",
+      "project": "https://pypi.org/project/filelock/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "fonttools",
+      "version": "4.65.0",
+      "project": "https://pypi.org/project/fonttools/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "project": "https://pypi.org/project/fsspec/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "glfw",
+      "version": "2.11.0",
+      "project": "https://pypi.org/project/glfw/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "gym",
+      "version": "0.25.2",
+      "project": "https://pypi.org/project/gym/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "gym-notices",
+      "version": "0.1.0",
+      "project": "https://pypi.org/project/gym-notices/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "imageio",
+      "version": "2.36.1",
+      "project": "https://pypi.org/project/imageio/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "imageio-ffmpeg",
+      "version": "0.8.2",
+      "project": "https://pypi.org/project/imageio-ffmpeg/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "importlib-resources",
+      "version": "7.1.0",
+      "project": "https://pypi.org/project/importlib-resources/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "project": "https://pypi.org/project/iniconfig/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "project": "https://pypi.org/project/jinja2/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "project": "https://pypi.org/project/jsonschema/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "project": "https://pypi.org/project/jsonschema-specifications/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "jupyter-core",
+      "version": "5.9.1",
+      "project": "https://pypi.org/project/jupyter-core/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "jupytext",
+      "version": "1.19.7",
+      "project": "https://pypi.org/project/jupytext/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "project": "https://pypi.org/project/kiwisolver/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "lazy-loader",
+      "version": "0.6",
+      "project": "https://pypi.org/project/lazy-loader/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "llvmlite",
+      "version": "0.42.0",
+      "project": "https://pypi.org/project/llvmlite/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "project": "https://pypi.org/project/markdown-it-py/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "project": "https://pypi.org/project/markupsafe/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "matplotlib",
+      "version": "3.7.5",
+      "project": "https://pypi.org/project/matplotlib/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "mdit-py-plugins",
+      "version": "0.7.0",
+      "project": "https://pypi.org/project/mdit-py-plugins/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "project": "https://pypi.org/project/mdurl/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "project": "https://pypi.org/project/mpmath/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "msgpack",
+      "version": "1.1.0",
+      "project": "https://pypi.org/project/msgpack/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "mujoco",
+      "version": "3.2.3",
+      "project": "https://pypi.org/project/mujoco/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "nbformat",
+      "version": "5.11.1",
+      "project": "https://pypi.org/project/nbformat/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "networkx",
+      "version": "3.4.2",
+      "project": "https://pypi.org/project/networkx/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "numba",
+      "version": "0.59.1",
+      "project": "https://pypi.org/project/numba/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "numpy",
+      "version": "1.23.5",
+      "project": "https://pypi.org/project/numpy/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "opencv-python",
+      "version": "4.6.0.66",
+      "project": "https://pypi.org/project/opencv-python/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "packaging",
+      "version": "26.4",
+      "project": "https://pypi.org/project/packaging/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pillow",
+      "version": "10.4.0",
+      "project": "https://pypi.org/project/pillow/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "platformdirs",
+      "version": "4.12.4",
+      "project": "https://pypi.org/project/platformdirs/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "project": "https://pypi.org/project/pluggy/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "psutil",
+      "version": "7.2.2",
+      "project": "https://pypi.org/project/psutil/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pygments",
+      "version": "2.21.0",
+      "project": "https://pypi.org/project/pygments/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pyopengl",
+      "version": "3.1.10",
+      "project": "https://pypi.org/project/pyopengl/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "project": "https://pypi.org/project/pyparsing/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pytest",
+      "version": "9.2.0",
+      "project": "https://pypi.org/project/pytest/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "python-dateutil",
+      "version": "3.0.0",
+      "project": "https://pypi.org/project/python-dateutil/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "pyyaml",
+      "version": "6.0.2",
+      "project": "https://pypi.org/project/pyyaml/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "referencing",
+      "version": "0.37.0",
+      "project": "https://pypi.org/project/referencing/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "rich",
+      "version": "15.0.0",
+      "project": "https://pypi.org/project/rich/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "robosuite",
+      "version": "1.4.0",
+      "project": "https://pypi.org/project/robosuite/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "rpds-py",
+      "version": "0.30.0",
+      "project": "https://pypi.org/project/rpds-py/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "scikit-image",
+      "version": "0.22.0",
+      "project": "https://pypi.org/project/scikit-image/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "scipy",
+      "version": "1.10.1",
+      "project": "https://pypi.org/project/scipy/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "project": "https://pypi.org/project/setuptools/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "shtab",
+      "version": "1.14.1",
+      "project": "https://pypi.org/project/shtab/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "six",
+      "version": "1.17.0",
+      "project": "https://pypi.org/project/six/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "svgwrite",
+      "version": "1.4.3",
+      "project": "https://pypi.org/project/svgwrite/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "sympy",
+      "version": "1.13.1",
+      "project": "https://pypi.org/project/sympy/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tifffile",
+      "version": "2025.5.10",
+      "project": "https://pypi.org/project/tifffile/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tomli",
+      "version": "2.5.0",
+      "project": "https://pypi.org/project/tomli/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "torch",
+      "version": "2.5.1+cpu",
+      "project": "https://pypi.org/project/torch/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tqdm",
+      "version": "4.67.1",
+      "project": "https://pypi.org/project/tqdm/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "traitlets",
+      "version": "5.16.1",
+      "project": "https://pypi.org/project/traitlets/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tree",
+      "version": "0.2.4",
+      "project": "https://pypi.org/project/tree/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "typeguard",
+      "version": "4.6.1",
+      "project": "https://pypi.org/project/typeguard/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "project": "https://pypi.org/project/typing-extensions/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tyro",
+      "version": "0.9.2",
+      "project": "https://pypi.org/project/tyro/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "tzdata",
+      "version": "2026.6",
+      "project": "https://pypi.org/project/tzdata/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "usd-core",
+      "version": "25.5",
+      "project": "https://pypi.org/project/usd-core/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "wand",
+      "version": "0.6.13",
+      "project": "https://pypi.org/project/wand/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "websockets",
+      "version": "13.1",
+      "project": "https://pypi.org/project/websockets/"
+    },
+    {
+      "environment": "evaluation-lock",
+      "name": "zipp",
+      "version": "4.1.2",
+      "project": "https://pypi.org/project/zipp/"
+    }
+  ]
+}
