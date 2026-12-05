@@ -2,7 +2,7 @@
 
 <h1 align="center">From Hesitation to Decision:<br>Guiding Robotic Actions through Introspective Attention Dynamics</h1>
 
-**🎇accepted at AAAI 2027**
+**🎉🎉 Accepted at AAAI 2027! See you at Montreal~**
 
 **Introspective Attention Guidance (IAG)**
 
