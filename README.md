@@ -1,7 +1,6 @@
 <div align="center">
 
-# From Hesitation to Decision
-### Guiding Robotic Actions through Introspective Attention Dynamics
+<h1 align="center">From Hesitation to Decision:<br>Guiding Robotic Actions through Introspective Attention Dynamics</h1>
 
 **Accepted at AAAI**
 
